@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ludovica Sassi — Engineering Portfolio</title>
+<meta name="description" content="Portfolio of Ludovica Sassi, MSc student in Transportation Electrification at Universidad Carlos III de Madrid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="badge">LS</span>Ludovica Sassi</a>
+  <nav class="links">
+    <a href="#work">Work</a>
+    <a href="#stack">Stack</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-right">
+    <span class="status"><i></i>Open to internships</span>
+    <a class="btn dark" href="#contact">Get in touch</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <img class="hero-art" src="assets/hero-halftone.png" alt="">
+  <div class="hero-inner">
+    <h1><span>I model how</span> <mark>electric vehicles</mark> <span>move —</span> <mark>from the cell</mark> <span>to the</span> <mark>overhead line</mark></h1>
+    <div class="hero-side">
+      <p><mark>Mechanical engineer, now an MSc student in Transportation Electrification at UC3M, Madrid. I build traction, battery and machine models and check them against real measurements.</mark></p>
+      <div class="cta">
+        <a class="btn lime" href="#work">See the work</a>
+        <a class="btn outline" href="docs/tram-traction-study.pdf" target="_blank">Read a report</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-track">
+  <span>MATLAB / SIMULINK / CYPELEC / LABVIEW / NI PXI / EXCEL SOLVER / BATTERY CYCLERS / ECM IDENTIFICATION / FIELD-ORIENTED CONTROL / TRACTION DIAGRAMS / REGENERATIVE BRAKING / REBT · ITC-BT / ACTUATOR-DISK THEORY / </span>
+  <span>MATLAB / SIMULINK / CYPELEC / LABVIEW / NI PXI / EXCEL SOLVER / BATTERY CYCLERS / ECM IDENTIFICATION / FIELD-ORIENTED CONTROL / TRACTION DIAGRAMS / REGENERATIVE BRAKING / REBT · ITC-BT / ACTUATOR-DISK THEORY / </span>
+</div></div>
+
+<div class="grid-bg">
+
+<!-- ============ ABOUT ============ -->
+<section class="sec" id="about">
+  <div class="label">01 / About</div>
+  <div class="about">
+    <p class="big"><span class="muted">I'm</span> <b class="olive">Ludovica Sassi</b><span class="muted"> — a mechanical engineer moving into e-mobility.</span> I start from real data, like a datasheet, an elevation map or a cycler log, and finish with a number someone can act on. <span class="muted">When an experiment goes wrong, I write that up too.</span></p>
+    <p class="meta">Madrid, Spain · UTC+1 · Italian · English · Spanish · <em>Open to internships &amp; thesis projects</em></p>
+  </div>
+</section>
+
+<!-- ============ NUMBERS ============ -->
+<section class="sec" id="numbers">
+  <div class="label">02 / By the numbers</div>
+  <h2>Numbers I can defend in an exam</h2>
+  <div class="numbers">
+    <div class="num n1"><b class="olive">12.26</b><span>kWh net energy, simulated tram run Piazza Venezia → Trastevere</span></div>
+    <figure class="num-art"><img src="assets/th-cad-cut.png" alt="CAD render of an optimised propeller blade"></figure>
+    <div class="num n2"><b>&lt;2.4 mV</b><span>RMSE of my 1-RC battery model fit</span></div>
+    <div class="num n3"><b>38 %</b><span>energy recovered by regenerative braking</span></div>
+    <div class="num n4"><b class="lime-t">7</b><span>projects &amp; labs taken from raw data to report</span></div>
+  </div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section class="sec" id="work">
+  <div class="label">03 / Selected work</div>
+  <h2>Projects I took from data to result</h2>
+  <p class="hint">Scroll sideways → · click a card for the full story</p>
+</section>
+<div class="cards" id="cards"></div>
+
+<!-- ============ STACK ============ -->
+<section class="sec" id="stack">
+  <div class="label">04 / Stack by layer</div>
+  <h2>The tools I actually use</h2>
+  <div class="stack">
+    <div class="tile"><h4>Modelling &amp; simulation <small>01</small></h4><p>MATLAB, Simulink, time-step simulation in Excel, Excel Solver optimisation, dq-frame machine models</p></div>
+    <div class="tile lime"><h4>E-mobility systems <small>02</small></h4><p>Traction &amp; railway dynamics, battery ECMs &amp; ageing, induction &amp; PM machines, power electronic converters, powertrain architectures</p></div>
+    <div class="tile"><h4>Lab &amp; experimental <small>03</small></h4><p>Battery cyclers, pulse / HPPC testing, LabVIEW, NI PXI acquisition, Pitot traverses, thrust bench</p></div>
+    <div class="tile"><h4>Electrical design <small>04</small></h4><p>CYPELEC, LV installation design to REBT / ITC-BT, protection coordination, 600 V DC traction supply</p></div>
+  </div>
+</section>
+
+</div><!-- /grid-bg -->
+
+<!-- ============ PROCESS (dark) ============ -->
+<section class="dark-sec">
+  <div class="grid-bg dark">
+    <div class="sec">
+      <div class="label">05 / How I work</div>
+      <h2>Four steps, from datasheet to number</h2>
+      <div class="process">
+        <figure><img src="assets/im-dynamics.jpg" alt="MATLAB plot of induction machine start-up"></figure>
+        <ol>
+          <li><span>01</span><h4>Gather</h4><p>Manufacturer sheets, maps, cycler logs. Every input gets a source and a status: datum, template value or assumption.</p></li>
+          <li><span>02</span><h4>Model</h4><p>The simplest model that answers the question: a 1-RC circuit, a time-step traction sim, a dq machine model.</p></li>
+          <li><span>03</span><h4>Validate</h4><p>Fit against measurements and report the error, like 2.4 mV RMSE, or check that the tram stops exactly at each platform.</p></li>
+          <li><span>04</span><h4>Report</h4><p>Results, limits and anomalies, written so someone else can reproduce them.</p></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="grid-bg">
+<!-- ============ EDUCATION ============ -->
+<section class="sec" id="education">
+  <div class="label">06 / Education</div>
+  <h2>Two degrees, one direction</h2>
+  <div class="timeline">
+    <div class="row">
+      <div class="when">2026 — now</div>
+      <div><h4>MSc in Transportation Electrification</h4><p class="where">Universidad Carlos III de Madrid · Spain</p>
+      <p>Electric power systems, energy storage, electric machines, power electronic converters, powertrain architecture, railway &amp; road vehicle dynamics, aircraft systems.</p></div>
+    </div>
+    <div class="row">
+      <div class="when">BSc</div>
+      <div><h4>BSc in Mechanical Engineering</h4><p class="where">Università degli Studi Roma Tre · Rome, Italy · Thesis: Project Olivair</p>
+      <p>Experimental study of the aerodynamic performance of non-conventional propellers for olive-harvesting UAVs.</p></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="sec">
+    <div class="label">07 / Contact</div>
+    <h2 class="shout"><span class="muted">Got a system that</span> <span class="muted">needs to go</span> electric? Let's talk.</h2>
+    <div class="contact-row">
+      <a class="btn lime" href="mailto:sassiludovica910@gmail.com">Email me</a>
+      <a class="mail" href="mailto:sassiludovica910@gmail.com">sassiludovica910@gmail.com</a>
+    </div>
+  </div>
+  <footer>
+    <nav><a href="https://www.linkedin.com/in/ludosassi/" target="_blank">LinkedIn</a><a href="docs/tram-traction-study.pdf" target="_blank">Tram report (PDF)</a><a href="docs/battery-cell-ecm-lab.pdf" target="_blank">Battery report (PDF)</a></nav>
+    <span>© 2026 Ludovica Sassi</span>
+  </footer>
+</section>
+
+</main>
+
+<!-- ============ PROJECT DETAIL MODAL ============ -->
+<div class="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true">
+    <button class="close" aria-label="Close">×</button>
+    <div class="modal-body"></div>
+  </div>
+</div>
+
+<script>
+const P = [
+{
+  id:'tram', no:'01', year:'2026', img:'tram-photo.jpg',
+  title:'Tram traction study — Rome Line 8',
+  tags:'EXCEL SIM · TRACTION · ENERGY',
+  blurb:'A 600 V DC tram simulated second by second over 9 stops, with adhesion limits and regenerative braking.',
+  role:'Course project · Electric Power Systems',
+  body:`<p>I simulated an ATAC Cityway II tram (600 V DC, 732 kW, 2-Bo-Bo-2) running the 2,995 m from Piazza Venezia to Stazione Trastevere. I gathered the vehicle data from manufacturer sheets, rebuilt the route's gradient profile from an elevation map, and extended the course template into a second-by-second multi-stop simulation with adhesion limits, gradients and regenerative braking.</p>`,
+  kpis:[['541 s','trip time, 9 stops'],['727 kW','peak line power'],['38 %','energy recovered by regen'],['23 Wh','per passenger·km']],
+  finding:'The tram is limited by adhesion, not by its motors, for its whole acceleration. Only 4 of its 8 axles are motored, so peak power never reaches the installed 915 kW.',
+  gallery:[['tram-traction.jpg','Traction diagram'],['tram-speed.jpg','Speed & distance vs time'],['tram-power.jpg','Line power & current'],['tram-gradient.jpg','Reconstructed gradient profile']],
+  pdf:'docs/tram-traction-study.pdf'
+},
+{
+  id:'battery', no:'02', year:'2026', img:'bat-fit.jpg',
+  title:'LiFePO₄ cell characterisation & ECM',
+  tags:'CYCLER · HPPC · PARAMETER ID',
+  blurb:'Pulse-discharge testing and an SoC-dependent 1-RC equivalent circuit model, fitted within 2.4 mV.',
+  role:'Lab · Energy Storage Systems · with Javier Ruiz Abdallah',
+  body:`<p>We characterised an A123 APR18650M1B LFP cell with a pulse-discharge test (10 % DoD steps, 10-minute rests) on a four-wire battery cycler. Then we identified a 1-RC equivalent circuit model whose parameters depend on state of charge. A least-squares fit of each pulse also accounted for the OCV drift during the pulse.</p>`,
+  kpis:[['78–84 mΩ','R₀, almost constant'],['+73 %','rise in R₁ at low SoC'],['47 mV','OCV span 100→50 % SoC'],['≤ 2.4 mV','RMSE of the fit']],
+  finding:'Our cell had not been recharged after the previous group, and its rested voltage still looked like 60 % SoC. Because the LFP curve is so flat, the voltage reading alone could not show the cell was nearly empty. We documented this anomaly in full.',
+  gallery:[['bat-ocv.jpg','OCV(SoC), the flat LFP plateau'],['bat-params.jpg','R₀, R₁, C₁ vs SoC'],['bat-pulses.jpg','Our session: the end-of-discharge knee']],
+  pdf:'docs/battery-cell-ecm-lab.pdf'
+},
+{
+  id:'machines', no:'03', year:'2026', img:'im-opt.jpg',
+  title:'Induction machine model & operating points',
+  tags:'MATLAB · dq / FOC · SIMULATION',
+  blurb:'Start-up dynamics, torque–speed curves and the optimal i_ds–i_qs point under current, voltage and flux limits.',
+  role:'MATLAB assignments · Electric Machines',
+  body:`<p>I modelled an induction motor in MATLAB. The work covers dynamic start-up simulation (shaft speed, stator currents and voltages in the flux-oriented frame), rotor flux tracking, steady-state torque–speed curves at 415 V / 50 Hz with load intersections, and the choice of the optimal <i>i<sub>ds</sub>–i<sub>qs</sub></i> operating point for 40 N·m at 1,600 and 2,600 rpm.</p>`,
+  kpis:[['415 V','50 Hz supply case'],['40 N·m','torque target'],['3','limits: |iₛ|, |vₛ|, λᵣ']],
+  finding:'At 2,600 rpm the voltage ellipse shrinks and pushes the selected point towards lower i_ds. This is field weakening, shown directly on the current plane.',
+  gallery:[['im-dynamics.jpg','Start-up dynamics'],['im-torque.jpg','Torque–speed curve'],['im-fluxframe.jpg','Flux-frame currents & voltages'],['im-flux.jpg','Rotor flux vs Lm·ids']],
+  dark:true
+},
+{
+  id:'vehicle', no:'04', year:'2026', img:'veh-simulink.jpg',
+  title:'Vehicle performance in Simulink',
+  tags:'SIMULINK · LONGITUDINAL DYNAMICS',
+  blurb:'Top speed, 0–100 km/h, 400 m / 1,000 m times and climbing angle from a longitudinal-dynamics model.',
+  role:'Computer lab · Road Vehicle Dynamics',
+  body:`<p>I built a Simulink longitudinal-dynamics model with engine map, gearbox, tyre and aerodynamic resistances to predict the standard performance figures of a passenger car.</p>`,
+  kpis:[['≈ 240 km/h','top speed'],['≈ 8 s','0–100 km/h']],
+  gallery:[['veh-speed.jpg','Speed vs time']],
+  pdf:'docs/vehicle-performance-analysis.pdf'
+},
+{
+  id:'evse', no:'05', year:'2026', img:null, glyph:'143<small>kW</small>',
+  title:'143 kW EV charging station — LV design',
+  tags:'CYPELEC · REBT · PROTECTIONS',
+  blurb:'Nine chargers in a supermarket car park, designed and verified to Spanish low-voltage regulations.',
+  role:'Lab 1 · Electric Power Systems',
+  body:`<p>We designed the supply for nine chargers (4 × 22 kW, 5 × 11 kW) in CYPELEC. We fixed each failing check one by one: we upsized cables for 40 °C ambient and grouping, used 2 × 240 mm² per phase on the 100 m feeder to meet the 0.5 % voltage-drop limit, and added 30 mA RCDs on every charging point (ITC-BT-24 / ITC-BT-52).</p>`,
+  kpis:[['9','charging points'],['2×240 mm²','feeder per phase'],['12 kA','fault level'],['30 mA','RCD per charger']],
+  pdf:'docs/evse-charging-station-lab.pdf'
+},
+{
+  id:'aggregator', no:'06', year:'2026', img:null, glyph:'€56.77',
+  title:'EV aggregator — smart charging',
+  tags:'EXCEL SOLVER · LP · FLEXIBILITY',
+  blurb:'Cost-optimal charging of ten EVs under a 250 kW site limit shared with residential load.',
+  role:'Lab 3 · Electric Power Systems',
+  body:`<p>I built an optimisation model that schedules charging for ten EVs against hourly prices, plug-in windows, wallbox ratings and a 250 kW site limit shared with residential load. Charging clusters at 11:00–15:00 and 04:00–05:00, and nothing runs from 16:00 to 23:00.</p>`,
+  kpis:[['613 kWh','delivered'],['€56.77','total cost'],['149.5 kW','peak EV load'],['250 kW','site limit respected']],
+  pdf:'docs/ev-aggregator-report.pdf'
+},
+{
+  id:'thesis', no:'07', year:'BSc', img:'th-blade.jpg',
+  title:'Project Olivair — propeller aerodynamics',
+  tags:'LABVIEW · NI PXI · EXPERIMENTAL',
+  blurb:'Thrust-bench tests of two optimised propeller blades for olive-harvesting drones.',
+  role:'BSc thesis · Mechanical Engineering · Roma Tre',
+  body:`<p>Olivair studies agricultural UAVs that harvest olives by blowing a controlled air flow through the tree. I tested a standard blade against two numerically optimised designs (#823 and #1204, with varied twist and taper) on a thrust bench. The bench used an NI PXIe chassis, LabVIEW control of a brushless motor via PWM, and Pitot traverses of the wake. I calibrated rotor speed from the acoustic signature, measured with a condenser microphone.</p>`,
+  kpis:[['3','blade configurations'],['> 3000','rotors in the optimisation set'],['#1204','best induced velocity per thrust']],
+  finding:'Blade #1204 produces an induced velocity comparable to the others with less thrust. That makes it the design that best fits the harvesting goal.',
+  gallery:[['th-bench.jpg','Test bench'],['th-velocity.jpg','Wake axial velocity profile'],['th-thrust.jpg','Thrust vs rpm'],['th-rpm.jpg','Duty-cycle → rpm calibration']]
+}];
+
+const cards = document.getElementById('cards');
+cards.innerHTML = P.map(p => `
+  <button class="card" data-id="${p.id}">
+    <div class="card-img ${p.img ? '' : 'glyph'}">${p.img ? `<img src="assets/${p.img}" alt="">` : `<b>${p.glyph}</b>`}</div>
+    <div class="card-head"><span>${p.no}</span><span>${p.year}</span></div>
+    <h3>${p.title}</h3>
+    <span class="tagbox">${p.tags}</span>
+    <p>${p.blurb}</p>
+    <span class="role">${p.role}</span>
+  </button>`).join('');
+
+const modal = document.querySelector('.modal'), mb = modal.querySelector('.modal-body');
+function open(id){
+  const p = P.find(x => x.id === id);
+  mb.innerHTML = `
+    <div class="label">${p.no} / ${p.role}</div>
+    <h2>${p.title}</h2>
+    <span class="tagbox">${p.tags}</span>
+    ${p.body}
+    <div class="kpis">${p.kpis.map(k=>`<div><b>${k[0]}</b><span>${k[1]}</span></div>`).join('')}</div>
+    ${p.finding ? `<p class="finding"><b>Key finding —</b> ${p.finding}</p>` : ''}
+    ${p.gallery ? `<div class="gallery ${p.dark?'dark':''}">${(p.img?[[p.img,'']]:[]).concat(p.gallery).filter(g=>g[1]!==''||true).map(g=>`<figure><img src="assets/${g[0]}" alt="${g[1]}">${g[1]?`<figcaption>${g[1]}</figcaption>`:''}</figure>`).join('')}</div>` : ''}
+    ${p.pdf ? `<a class="btn lime" href="${p.pdf}" target="_blank">Read the full report (PDF)</a>` : ''}`;
+  modal.hidden = false; document.body.style.overflow = 'hidden';
+}
+function close(){ modal.hidden = true; document.body.style.overflow = ''; }
+cards.addEventListener('click', e => { const c = e.target.closest('.card'); if (c) open(c.dataset.id); });
+modal.addEventListener('click', e => { if (e.target === modal || e.target.closest('.close')) close(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+</script>
+</body>
+</html>
